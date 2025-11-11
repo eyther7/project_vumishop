@@ -1,0 +1,412 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.roboto-default {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+/* header section */
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 105px;
+    background-color: #a5c6ed;
+    align-items: center;
+} 
+
+/* logo */
+
+.logo{
+    margin-left: 10px;
+}
+
+.logoImg{
+    border-radius: 50%;
+    height: 55px;
+    margin-left: 28px;
+}
+
+/* nav bar */
+
+/* .navUl{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+.navUl > li{
+    margin: 30px;
+    list-style: none;
+}
+
+.navUl > li > a{
+    text-decoration: none;
+    color: black;
+} */
+
+/* search bar */
+
+.propertyIdDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    background-color: transparent;
+    border: 1px solid;
+    border-radius: 55px;
+}
+
+.propertyIdDiv:hover{
+    box-shadow: 0 0 1px 1px grey;
+    border: 1px solid grey;
+    transition-duration: 1s;
+}
+
+
+.propertyId{
+    padding: 0 0 0 17px;
+    height: 30px;
+    width: 390px;
+    border: none;
+    background-color: transparent;
+}
+
+.propertyId:focus {
+   outline: none; 
+}
+.propertyIdDiv > img {
+    height: 18px;
+    width: 18px;
+    margin-right: 6px;
+}
+
+.propertyId::placeholder{
+    padding-left: 7px;
+    opacity: 0.9;
+    color: darkslategrey;
+    font-size: 16px;
+}
+
+/* login */
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(245, 179, 57);
+    margin-right: 25px;
+    border-radius: 15%;
+    padding-left: 5px;
+   background-color: white;
+}
+
+.login:hover{
+    box-shadow: 0 0 1px 1px orange;
+}
+
+#loginBtn:hover{
+    color: orange;
+}
+
+.login > img{
+    height: 22px;
+    width: 22px;
+    background-color: transparent;
+    border-radius: 50%;
+}
+
+#loginBtn{
+    height: 30px;
+    width: 50px;
+    font-size: 16px;
+    border: none;
+    background-color: transparent;
+    padding-left: 0px;
+}
+
+/* hero section */
+
+.heroImgDiv{
+    display: flex;
+    justify-content: center;
+}
+
+.heroImg{
+    max-width: 720px;
+    max-height: 280px;
+    margin-top: 3px;
+
+}
+
+.heroBtn{
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.heroBtnDiv{
+    text-align: center;
+    height: 182px;
+    width: 345px;
+    margin: 15px 0;
+    box-shadow: 0px 0px 5px 2px grey;
+}
+
+.heroBtnDiv > img{
+    max-width: 163px;
+    max-height: 97px;
+}
+
+.buySellBtn{
+    padding: 20px;
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 5%;
+    box-shadow: 0px 1px 5px 2px grey;
+    
+}
+
+.buyBtn{
+    background-color: #8cb035;
+    margin-top: 32px;
+}
+
+.sellBtn{
+    background-color: red;
+    margin-top: 32px;
+}
+
+/* container  */
+
+.container{
+    text-align: center;
+    margin-top: 40px;
+    
+}
+
+
+.productsBox{
+    margin-top: 40px;
+    
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(3, 235px);
+    justify-content: center;
+    gap: 10px;
+}
+
+.productBox{
+    height: 280px;
+    box-shadow: 0 0 3px 1px grey;
+}
+
+.productBox > img{
+    width: 90%;
+    height: 170px;
+    margin-top: 5px;
+}
+
+.productBox > h4{
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.des{
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin: 10px 0;
+
+}
+
+.desP{
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.513);
+}
+
+.boxBtn{
+    padding: 6px;
+    width: 70px;
+    font-size: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* newsletter */
+
+.newsletter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 120px;
+    margin-bottom: 50px;
+}
+
+.inputData > h4 {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.newsLetterSub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    height: 120px;
+    width: 722px;
+    background-color: #a5c6ed;
+}
+
+.newsletterImg{
+    height: 170px;
+    width: 225px;
+    border: 1px solid black;
+    border-radius: 8px;
+    position: relative;
+    bottom: 10px;
+    right: 25px;
+}
+
+.inputlink{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.inputlink > input {
+    background-color: transparent;
+    margin-right: 8px;
+    height: 24px;
+    border-radius: 5px;
+}
+
+.inputlink > button {
+    padding: 7px 9px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(245, 187, 29);
+    margin-right: 8px;
+}
+
+.inputlink > p {
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    margin-right: 8px;
+}
+
+.inputlink > img{
+    height: 27px;
+    width: 27px;
+}
+
+footer{
+    border-top: 1px solid;
+}
+
+.footerLogo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.footerLogo > img {
+    height: 100px;
+    width: 100px;
+}
+
+.contactDiv{
+    text-align: center;
+    margin-top: 5px;
+}
+
+.locationDiv{
+    text-align: center;
+    margin-top: 35px;
+}
+
+.location {
+    text-decoration: underline;
+    color: black;
+}
+
+.navDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    margin-top: 35px;
+}
+
+.navDiv > .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border-left: 1px solid black;
+    padding-left: 10px;
+}
+
+.navDiv > .nav > a {
+    text-decoration: none;
+    color: black;
+}
+
+.navDiv > .nav > a:hover{
+    /* border-bottom: 1px solid #a5c6ed; */
+    transition-duration: 1s;
+    text-decoration: underline;
+    text-shadow: 0px 0px 4px #a5c6ed;
+}
+
+.socialDiv {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.socialDiv > img:hover {
+    border: 1px solid #a5c6ed;
+    box-shadow: 0 0 4px 1px #a5c6ed;
+    overflow: scroll;
+    transition-duration: 0.7s;
+}
+
+.socialDiv > img {
+    height: 25px;
+    width: 25px;
+    border: 1px solid black;
+    border-radius: 50%;
+    padding: 2px;
+}
+
+.tradeMarkDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.tradeMark{
+    font-size: 12px;
+    font-style: italic;
+}
