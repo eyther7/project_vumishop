@@ -1,8 +1,3 @@
-*{
-    margin: 0;
-    padding: 0;
-}
-
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 .roboto-default {
@@ -12,6 +7,12 @@
   font-style: normal;
   font-variation-settings:
     "wdth" 100;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
 }
 
 
@@ -103,38 +104,30 @@ header{
 /* login */
 
 .login {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 1px solid rgb(245, 179, 57);
-    margin-right: 25px;
-    border-radius: 15%;
-    padding-left: 5px;
-   background-color: white;
-}
-
-.login:hover{
-    box-shadow: 0 0 1px 1px orange;
-}
-
-#loginBtn:hover{
-    color: orange;
-}
-
-.login > img{
-    height: 22px;
-    width: 22px;
-    background-color: transparent;
-    border-radius: 50%;
+    position: relative;
+    right: 60px;
 }
 
 #loginBtn{
-    height: 30px;
-    width: 50px;
-    font-size: 16px;
-    border: none;
-    background-color: transparent;
-    padding-left: 0px;
+    height: 27px;
+    width: 77px;
+    padding-right: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 1rem;
+    background-color: black;
+    color: #ffffff;   
+    font-weight: bolder;
+}
+
+#loginBtn i{
+   font-size: 18px;
+   position: relative; 
+   right: 10px;
+   background-color: rgb(255, 255, 255);
+   padding: 8px;
+   border-radius: 50%;
 }
 
 /* hero section */
@@ -171,22 +164,23 @@ header{
 }
 
 .buySellBtn{
-    padding: 20px;
+    padding: 15px;
     border: none;
     margin-bottom: 15px;
     border-radius: 5%;
     box-shadow: 0px 1px 5px 2px grey;
-    
+    color: #ffffff;
+    font-size: 1rem;
+    width: 145px;
+    margin-top: 32px;
 }
 
 .buyBtn{
     background-color: #8cb035;
-    margin-top: 32px;
 }
 
 .sellBtn{
-    background-color: red;
-    margin-top: 32px;
+    background-color: red;  
 }
 
 /* container  */
@@ -292,14 +286,17 @@ header{
 .inputlink > input {
     background-color: transparent;
     margin-right: 8px;
-    height: 24px;
+    height: 20px;
     border-radius: 5px;
+    outline: none;
+    padding: 4px;
 }
 
 .inputlink > button {
     padding: 7px 9px;
     border: none;
     border-radius: 8px;
+    color: #ffffff;
     background-color: rgb(245, 187, 29);
     margin-right: 8px;
 }
@@ -383,19 +380,23 @@ footer{
     gap: 15px;
 }
 
-.socialDiv > img:hover {
-    border: 1px solid #a5c6ed;
+.socialDiv > a > i:hover {
     box-shadow: 0 0 4px 1px #a5c6ed;
-    overflow: scroll;
     transition-duration: 0.7s;
 }
 
-.socialDiv > img {
-    height: 25px;
-    width: 25px;
-    border: 1px solid black;
+.socialDiv > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    
+}
+
+.socialDiv > a > i {
+    padding: 5px;
+    font-size: 1.2rem;
     border-radius: 50%;
-    padding: 2px;
 }
 
 .tradeMarkDiv{
